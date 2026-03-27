@@ -51,4 +51,16 @@ Infra         AWS · Docker · GraphQL · Node.js
 
 ---
 
+## When I'm not building
+
+Salsa dancing · hiking and trekking in the Andes · board games · astrophysics deep dives · reading about economics, history, and physics · tinkering with IoT projects · teaching builders · coffee with friends and family.
+
+---
+
+## Open to collaborations
+
+ZK infrastructure and research · DeFi protocol design · mentoring builders across LATAM · speaking/writing about zero-knowledge systems · IoT + blockchain projects · teaching anything worth learning together.
+
+---
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dacarva-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/dacarva)
